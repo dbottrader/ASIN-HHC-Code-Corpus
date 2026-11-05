@@ -49840,21 +49840,6 @@
   ]
  },
  {
-  "sha256": "c1a9ea3612cf1bf5232efb2701e68105c190260a075ef58ae3f3e2940b17e528",
-  "sha8": "c1a9ea36",
-  "lang": "unknown",
-  "purpose": "unknown",
-  "bytes": 93,
-  "occurrences": 1,
-  "sources": [
-   {
-    "mirror": "grok",
-    "file": "grok-library/chats/080-meta-inverted-video-consciousness-awakening.md",
-    "heading": "USER \u2014 2026-05-29T03:43:41Z"
-   }
-  ]
- },
- {
   "sha256": "c1af7b4d11d4593ab3ef90cba7901f79ce7fe4cb4efbf3ef86c829a194be82c5",
   "sha8": "c1af7b4d",
   "lang": "yaml",

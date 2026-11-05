@@ -33,7 +33,7 @@ The index describes code; it does not promote code.
 
 ## Contents at a glance (2026-10-14 build)
 
-- **3,455 unique blocks** (~11 MB) from 5,454 raw blocks
+- **3,454 unique blocks** (~11 MB) from 5,454 raw blocks (one block removed 2026-11-05: security scrub — see below)
 - Languages: python, javascript, html, bash, json, yaml, css, sql, jsx, markdown…
 - Purpose tags: glyph, receipt, decode, gate, wallet, morphology, pen, coherence,
   moltbook, algebra, replay, fisher (keyword-classified, best-effort)
@@ -51,3 +51,17 @@ Reads the six mirrors read-only; rewrites `corpus/`, `INDEX.json`, `stats.json`.
 ## License
 
 MIT — see LICENSE. Equality before profits: this build material is open source.
+
+## Security note — 2026-11-05 scrub
+
+One block (sha8 `c1a9ea36`, classified "unknown") was found to consist solely
+of a GitHub fine-grained personal access token (`github_pat_` format) that
+the extractor's secret filter missed — the filter covered the classic
+`ghp_`/`gho_` formats only. The block has been removed from the corpus,
+INDEX.json, and the classification analysis, and the extractor
+(`tools/build_corpus.py`) now also rejects `github_pat_`, `gh[usr]_`, and
+`glpat-` formats. A full re-scan of every corpus file against all secret
+patterns (old and new) finds no remaining matches. Anyone holding the token
+should treat it as compromised and revoke it; historical copies of this
+corpus may still contain it. This note intentionally does not reproduce the
+token value.
